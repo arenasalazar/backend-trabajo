@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Validador de Guía de Precios</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container mt-4">
+    <h1>Validador de Guía de Precios</h1>
+    <form id="upload-form">
+      <div class="mb-3">
+        <label>Archivo Excel</label>
+        <input type="file" id="excel" class="form-control" required>
+      </div>
+      <div class="mb-3">
+        <label>Archivo PDF</label>
+        <input type="file" id="pdf" class="form-control" required>
+      </div>
+      <button type="submit" class="btn btn-primary">Subir y Validar</button>
+    </form>
+    <div id="results" class="mt-4"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
